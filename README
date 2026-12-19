@@ -1,5 +1,3 @@
-# merck-dcf-valuation
-FCFF DCF valuation of Merck &amp; Co in Python
 # Merck & Co (MRK) – DCF Valuation in Python
 
 FCFF discounted cash flow valuation of Merck, rebuilt in Python from my Excel model.
